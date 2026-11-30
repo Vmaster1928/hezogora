@@ -3,144 +3,89 @@
 ---
 
 
-## 1. Identidade e história
 
-Valiorus é a maior cidade de Hezógora e o centro da civilização mais poderosa do continente. Governada como uma monarquia aristocrática sob a dinastia da família real **Valioros**, a chamada Cidade Dourada combina arquitetura de mármore branco, domos folheados a ouro, amplas avenidas pavimentadas e jardins suspensos. A metrópole se divide em quatro grandes setores: **Portões da Alvorada** (entrada comercial, caravanas e docas), **Anel dos Mercadores** (comércio, oficinas e guildas), **Terraços de Marfim** (mansões nobres, teatros e embaixadas) e a **Coroa Solar** (sede do palácio real do Arqui-Rei e da Primeira Divisão do Pacto dos Guardiões).
+# Valiorus — A Cidade Dourada
 
-Em Valiorus, conflitos abertos nas ruas são tratados como barbárie; disputas de poder são vencidas com moedas, contratos, alianças matrimoniais e espionagem. A história recente da aristocracia local carrega episódios marcantes de intriga, como o escândalo em que a jovem nobre Aurelia Veyr entregou a própria família ao Pacto dos Guardiões após descobrir que financiavam secretamente uma guerra entre dois reinos para lucrar com a venda de armas.
+> *"Enquanto o Sol tocar o trono, Valiorus permanecerá de pé."*
 
-- **Tradição — A Semana do Ouro Aberto:** Grande feira anual e assembleia diplomática sancionada pela Casa Valioros, na qual tarifas alfandegárias são reduzidas e caravanas de todo o continente trazem mercadorias raras para leilão sob trégua estrita.
-- **Regras de Circulação _(Regra da Casa)_:** Nos **Terraços de Marfim** e na **Coroa Solar**, o trânsito de grupos fortemente armados exige um _Selo de Trânsito_ (obtido na Chancelaria Dourada ou via Pacto dos Guardiões) ou o acompanhamento de um anfitrião da nobreza. Personagens com o antecedente _Nobre_ (habilidade _Posição de Privilégio_ do D&D 5e) ou agentes acreditados pelo Pacto têm acesso facilitado sem caução.
+Erguida sobre uma vasta ilha cercada por muralhas alvas, **Valiorus** anuncia sua grandiosidade a quem ainda se encontra a quilômetros da costa. Suas torres de pedra branca e mármore refletem a luz do oceano, coroadas por domos folheados a ouro, pontes incrustadas de metal precioso, avenidas amplas e jardins suspensos. Maior metrópole de [[Lore/Jord/Hezógora/Hezógora\|Hezógora]] e centro da civilização mais poderosa do continente, **A Cidade Dourada** é o lugar onde o luxo, o comércio marítimo e a alta política se encontram.
 
-## 2. Comércio e serviços
+Sob o brilho de sua arquitetura, porém, Valiorus possui suas próprias leis silenciosas. Aqui, a violência aberta nas ruas é vista como barbárie — as verdadeiras batalhas da cidade são travadas com moedas, contratos, casamentos estratégicos e informação. Sua população majoritariamente humana sustenta algumas das melhores estradas, hospitais, portos e frotas navais de Hezógora, mas sob uma sociedade profundamente hierarquizada, onde linhagem, riqueza e influência definem até onde alguém pode subir.
 
-Por ser o maior polo econômico de Hezógora, todos os itens mundanos do _Livro do Jogador_ estão disponíveis pelo preço de tabela, concentrados em grandes complexos comerciais integrados.
+---
 
-|Local|Responsável|Função para os jogadores|Mecânicas D&D 5e e Procedimentos|
-|---|---|---|---|
-|**Galeria das Mil Moedas**|Mercador-Mor Cassian Vane|* Comprar e vender qualquer equipamento comum, kits, ferramentas, roupas finas e provisões. * Vender gemas, joias e objetos de arte pelo valor integral. * Adquirir componentes materiais com custo em PO para magias (ex.: diamantes, pérolas, incensos). * Trocar grandes volumes de moedas físicas por gemas ou cartas de câmbio leves.|* **Tabelas Oficiais:** Preços seguem o cap. 5 do _Livro do Jogador_. * **Liquidez Total:** Gemas e objetos de arte são comprados por 100% do valor de avaliação. * **Carga:** Cartas de câmbio eliminam o peso de moedas (regra de _Capacidade de Carga_ — 50 moedas = 0,5 kg).|
-|**Arsenal e Forjas da Coroa**|Mestre-Armeiro Doran Valen|* Comprar armas marciais e armaduras de qualquer tipo (incluindo _Meia-Armadura_ e _Armadura de Placas_). * Reparar armas, armaduras e chassis metálicos/mecanismos. * Pratear armas para superar resistências de criaturas. * Encomendar equipamentos sob medida ou gravados para a corte.|* **Prateamento Oficial:** Custa 100 po por arma ou 10 munições (_Livro do Jogador_). * **Reparos:** Uso de _Ferramentas de Ferreiro_ ou _Funileiro_ ou pagamento de 10% a 25% do valor do item danificado. * **Traje/Armadura de Gala _(Regra da Casa)_:** Gravuras nobres (+50 po) concedem vantagem em testes de Carisma (Persuasão) em eventos formais da corte local.|
-|**Conclave do Lótus Dourado**|Arquimaga Lyra Belmont|* Comprar _Poções de Cura_ (50 po), _Antitoxinas_ (50 po), focos arcanos, tintas raras e papel para grimórios. * Comprar ou encomendar pergaminhos de magia de 1º e 2º círculo. * Contratar identificação de itens mágicos e análise de venenos ou maldições. * Consultar a biblioteca erudita sobre história, nobreza e cosmologia dos Círculos.|* **Cópia de Grimório:** 50 po e 2 horas por círculo da magia (_Livro do Jogador_). * **Identificação:** 20 po por item (conjurador local lança _Identificação_). * **Pesquisa:** Segue a atividade de tempo livre _Pesquisa_ (testes de Inteligência [Arcanismo/História] com vantagem pelo acervo mediante taxa de 5 po/dia).|
-|**Companhia das Rotas Reais**|Intendente Viktor Solis|* Comprar ou alugar montarias (_Cavalo de Montaria_, _Cavalo de Guerra_, _Pônei_) e veículos (_Carruagem_, _Carroça_). * Contratar viagem segura em comboios terrestres ou rotas costeiras para outras localidades de Hezógora.|* **Preços Oficiais:** Montarias, selas e passagens seguem a tabela de _Montarias e Veículos_ do _Livro do Jogador_. * **Comboios Seguros:** Viajar com caravanas da companhia mantém ritmo Normal e reduz a frequência de encontros hostis na estrada a critério do mestre.|
+## Dados Gerais
 
-- **Limites comerciais:** Itens mágicos permanentes, venenos ilegais e componentes para magias de 6º círculo ou superior não são vendidos abertamente no balcão. A disponibilidade, o preço e o prazo de encomendas especiais são definidos pelo mestre conforme o item e a situação.
+| Atributo | Informação |
+| :--- | :--- |
+| **Título** | A Cidade Dourada |
+| **Localização** | Ilha de Valiorus |
+| **População** | Majoritariamente humana |
+| **Governo** | Monarquia aristocrática e mercantil |
+| **Governante** | **Arqui-Rei Valerius Valiorus** (**Casa Valiorus**) |
+| **Principais Recursos** | Ouro, prata, mármore, pesca, agricultura, pedras preciosas e comércio marítimo |
+| **Monumento** | **O Palácio do Sol** |
+| **Presença do Pacto** | Sede da **Primeira Divisão** de [[Lore/Jord/Hezógora/Facções/O Pacto Dos Guardiões\|O Pacto dos Guardiões]] |
 
-## 3. Governo, instituições, missões e recrutamento
+---
 
-Valiorus é uma monarquia aristocrática centralizada na **Coroa Solar**, que governa a metrópole e seus domínios em coexistência com a sede da **Primeira Divisão do Pacto dos Guardiões**. O Arqui-Rei, a Câmara dos Pares e a Chancelaria integram a mesma estrutura governamental; não são autoridades independentes.
+## História, Tradição e o Palácio do Sol
 
-### Administração Real de Valiorus
+Séculos atrás, a ilha de Valiorus era dividida entre sete famílias humanas que guerreavam continuamente pelo controle dos portos, das minas e das terras férteis. Em meio ao conflito ergueu-se **Aldric Valiorus**, um jovem nobre de rara habilidade política que percebeu que nenhuma casa venceria sozinha. Cinco famílias aceitaram sua proposta de aliança; as duas que recusaram foram derrotadas na **Guerra das Sete Marés**. Aldric fundou a cidade no coração da ilha e concedeu terras e títulos às casas aliadas em troca de juramento de lealdade à **Casa Valiorus**. Séculos depois, a descoberta de imensos veios de ouro nas montanhas da ilha consolidou Valiorus como a maior potência econômica de Hezógora.
 
-- **Arqui-Rei Valerius Valioros:** Soberano supremo e chefe da dinastia **Valioros**, autoridade máxima política, civil e militar da monarquia aristocrática, responsável por decretos reais, tratados internacionais e comando supremo das forças de defesa.
-- **Câmara dos Pares Dourados:** Conselho deliberativo formado pelos chefes das grandes casas aristocráticas e corporações reais; assessora o Arqui-Rei na votação de tributos, leis mercantis e concessões territoriais.
-- **Chancelaria Dourada — Ministra Evelyn Vance:** Órgão administrativo executivo da Coroa responsável por audiências reais e nobres, emissão de salvo-condutos, registros genealógicos e territoriais, cobrança de fianças e gestão dos contratos públicos.
+A memória recente da aristocracia também guarda episódios célebres de intriga — como o escândalo em que a jovem nobre **[[Aurelia Veyr\|Aurelia Veyr]]** entregou a própria família a [[Lore/Jord/Hezógora/Facções/O Pacto Dos Guardiões\|O Pacto dos Guardiões]] ao descobrir que financiavam secretamente uma guerra entre dois reinos para lucrar com a venda de armas.
 
-**Funções para os jogadores na Administração:**
+### O Palácio do Sol
+No ponto mais elevado da ilha, dominando a **Coroa Solar**, ergue-se o **Palácio do Sol**, residência da família real. Seu grande salão abriga um imenso teto de vidro: segundo o rito sagrado da dinastia, todo novo Arqui-Rei precisa assumir o trono sob a luz direta do nascer do sol, renovando a antiga promessa de que Valiorus jamais cairá enquanto a luz alcançar sua coroa.
 
-- Solicitar audiência oficial com a nobreza ou com a corte do Arqui-Rei Valerius Valioros.
-- Emitir _Selos de Trânsito_ para portar armamento pesado nos distritos nobres ou salvo-condutos comerciais.
-- Consultar registros públicos de linhagens aristocráticas, propriedades e tratados históricos.
-- Pagar fianças civis para liberar aliados detidos por contravenções não letais.
+### A Semana do Ouro Aberto
+Uma vez por ano, a Casa Valiorus sanciona a **Semana do Ouro Aberto** — uma grandiosa feira comercial e assembleia diplomática em que tarifas alfandegárias são reduzidas e caravanas e navios de todo o continente trazem mercadorias raras para leilão sob trégua estrita.
 
-### Quadro de Contratos Civis
+---
 
-- **Local:** Salão dos Editais (anexo à Chancelaria Dourada) — **Responsável:** Comissário Julian Kross.
-- É o ponto oficial para administrar missões e contratos financiados pela Coroa, guildas mercantis e casas aristocráticas.
-- **O que os jogadores podem fazer:**
-    1. Consultar editais abertos (escolta de caravanas reais, investigação de roubos patrimoniais, proteção de dignitários, caça a monstros nas rotas comerciais ou recuperação de cargas).
-    2. Verificar exigências específicas do contratante (como sigilo absoluto, prazo rígido ou captura de alvos com vida).
-    3. Registrar o grupo no livro da Chancelaria para assumir formalmente o contrato.
-    4. Apresentar a prova de conclusão exigida no edital (selo assinado pelo contratante, carga recuperada ou prisioneiro entregue à guarda) e retirar a recompensa em ouro ou cartas de crédito na tesouraria.
-- **Limites:** Contratos dependem da disponibilidade. Quebrar cláusulas de discrição ou causar destruição não autorizada na cidade resulta em abatimento da recompensa para cobrir danos cívicos.
+## Os Quatro Setores da Cidade Dourada
 
-### O Pacto dos Guardiões — Primeira Divisão
+Valiorus sobe das docas movimentadas até os salões de mármore da realeza em quatro grandes setores:
 
-Valiorus abriga a sede da **Primeira Divisão**, que representa a influência política do Pacto dos Guardiões em Hezógora.
+- **Portões da Alvorada:** A porta comercial da ilha, marcada por portos monumentais, alfândegas, garagens de comboios e o fluxo contínuo de viajantes, marinheiros e mercadores.
+- **Anel dos Mercadores:** O pulso econômico e artesanal da metrópole, reunindo grandes galerias comerciais, forjas, escolas arcanas, praças cívicas e a **Alameda dos Seis Pilares**.
+- **Terraços de Marfim:** Distritos elevados de mansões nobres, embaixadas estrangeiras, teatros e salões aristocráticos. O trânsito de grupos fortemente armados exige um *Selo de Trânsito* oficial ou acompanhamento de um anfitrião da nobreza.
+- **Coroa Solar:** O cume fortificado da cidade, onde se erguem o **Palácio do Sol**, a **Câmara dos Pares Dourados**, a **Chancelaria Dourada** e o **Bastião da Alvorada**.
 
-- **Capitã:** **Aurelia Veyr (“A Dama Dourada”)** — Meio-elfa, 38 anos, especialista em diplomacia, espionagem e inteligência política.
-- **Local:** Bastião da Alvorada (na Coroa Solar).
-- **O que os jogadores podem fazer:**
-    - Reportar ameaças que ultrapassem fronteiras (cultos proibidos, anomalias mágicas, movimentações de monstros ou conspirações entre reinos).
-    - Aceitar missões de inteligência, contraespionagem, escolta diplomática continental e investigação de corrupção política.
-    - Solicitar cartas de recomendação ou comunicação oficial com outras divisões do Pacto pelo continente.
-- **Procedimento e Limites:** Demandas iniciais são registradas pelos oficiais da divisão; a Capitã Aurelia Veyr recebe diretamente grupos que tragam provas de ameaças graves, credenciais de outros capitães ou assuntos ligados ao Diretor Yfergifin Novacrono. O Pacto não se submete à Coroa e não intervém em disputas comerciais comuns de Valiorus, pois seus membros respondem apenas ao juramento de proteger Hezógora.
+---
 
-### Companhia da Lança Dourada (Recrutamento)
+## Governo, Instituições e Defesas
 
-- **Local:** Pátio dos Contratados (Portões da Alvorada) — **Responsável:** Intendente Marcus Vilar.
-- Ponto centralizado para contratação de profissionais, especialistas e mão de obra temporária.
-- **Profissionais disponíveis e Mecânicas D&D 5e:**
-    - **Auxiliar / Cocheiro / Carregador** (_Plebeu_, 2 pp/dia, _Livro do Jogador_): Conduz veículos, cuida de montarias e carrega equipamentos fora de zonas de combate.
-    - **Guarda de Escolta** (_Guarda_, CA 16, 11 PV, 2 po/dia): Protege acampamentos, cargas e residências urbanas.
-    - **Mercenário Veterano** (_Veterano_, CA 17, 58 PV, 10 po/dia, sujeito à disponibilidade): Acompanha o grupo em estradas perigosas e escoltas armadas.
-    - **Escriba / Intérprete / Consultor de Etiqueta** (_Nobre_ ou _Plebeu_ com proficiência em Idiomas, História e Persuasão, 2 po/dia): Traduz documentos e executa a ação de _Ajudar_ em testes sociais de protocolo na corte.
-- **Limites:** Exige pagamento de 50% adiantado. Nenhum contratado comum aceita missões suicidas ou incursões em masmorras mortais sem acordo prévio; diante de perigo extremo não previsto em contrato, o mestre pode exigir testes de Sabedoria (CD 10 a 15) para evitar que o contratado bata em retirada.
+A autoridade suprema pertence ao **Arqui-Rei Valerius Valiorus**, sustentado por uma administração centralizada e pelo equilíbrio delicado entre cinco grandes pilares da cidade: a **Casa Valiorus**, o **Círculo dos Mercadores Dourados**, a **Ordem do Sol Branco**, o **Conselho dos Navegantes** e a **Guilda dos Artesãos**. Em troca de infraestrutura exemplar e segurança, a Coroa exige impostos elevados, serviço militar, respeito às leis comerciais e lealdade absoluta — traição contra a família real é considerada o crime máximo.
 
-## 4. Defesas
+- **Administração Real e Chancelaria Dourada:** O Arqui-Rei governa ao lado da **Câmara dos Pares Dourados** (chefes das casas nobres e grandes corporações) e da **Chancelaria Dourada**, dirigida pela **Ministra Evelyn Vance**, responsável por audiências, registros genealógicos, fianças e emissão de *Selos de Trânsito*. Anexo à Chancelaria funciona o **Salão dos Editais**, sob o **Comissário Julian Kross**, onde grupos podem registrar e cumprir contratos oficiais da Coroa e das guildas.
+- **Forças Defensivas:** Valiorus mantém uma poderosa frota naval e um contingente terrestre de **1.500 defensores** divididos em três corpos: a **Guarda dos Portões e Alfândega** (**Comandante Vaelen Korr**), que inspeciona cargas e entradas; a **Vigilância Cívica** (**Capitã Miranda Sol**), responsável pela ordem nos bairros mercantis e residenciais; e a **Guarda Solar** (**Marechal Tarius Valiorus**), elite ligada à **Ordem do Sol Branco** que protege a família real, os Terraços de Marfim e a Coroa Solar.
+- **[[Lore/Jord/Hezógora/Facções/O Pacto Dos Guardiões\|O Pacto dos Guardiões]] — Primeira Divisão:** Sediada no **Bastião da Alvorada** (Coroa Solar), a Primeira Divisão é o principal braço diplomático e político de [[Lore/Jord/Hezógora/Facções/O Pacto Dos Guardiões\|O Pacto dos Guardiões]]. Quando disputas entre reinos ameaçam virar guerra, seus agentes costumam ser os primeiros enviados. É liderada pela Capitã **[[Aurelia Veyr\|Aurelia Veyr]]**, uma meio-elfa alta e de presença marcante, de pele morena, longos cabelos negros presos em trança com detalhes dourados e olhos dourados, vestida sempre em branco e dourado — figura conhecida nas cortes de todo o continente.
 
-Valiorus mantém um contingente de **1.500 integrantes** distribuídos em três forças com funções operacionais distintas:
+### Fé na Alameda dos Seis Pilares
+Os grandes templos de Valiorus reverenciam os Deuses Maiores de [[Lore/Jord/Hezógora/Hezógora\|Hezógora]] ao longo da **Alameda dos Seis Pilares**:
 
-|Unidade|Efetivo|Responsável|Função operacional|
-|---|---|---|---|
-|**Guarda dos Portões e Alfândega**|400|Comandante Vaelen Korr|Controlar entradas e saídas da cidade, inspecionar caravanas e cargas, recolher taxas alfandegárias e emitir lacres de entrada.|
-|**Vigilância Cívica**|800|Capitã Miranda Sol|Patrulhar o Anel dos Mercadores e os bairros residenciais, manter a ordem pública, conter brigas e efetuar prisões comuns.|
-|**Guarda Solar (Guarda Real)**|300|Marechal Tarius Valioros|Proteger o Arqui-Rei, a família real Valioros, os Terraços de Marfim, a Coroa Solar e a tesouraria real.|
+- **Basílica do Sol Nascente ([[Lore/Exterior/Deuses Maiores/Aelion\|Aelion]]):** Conduzida pela **Alta Sacerdotisa Celina Vane**, dedicada ao acolhimento, à vitalidade e aos ritos do Sol.
+- **Salão dos Sete Canários ([[Lore/Exterior/Deuses Maiores/Bahamut\|Bahamut]]):** Guiado pelo **Grão-Lector Albus**, renomado centro de arquivos teológicos, estudo e aconselhamento prudente.
+- **Oficina-Santuário do Engenho Azul ([[Lore/Exterior/Deuses Maiores/Tharion\|Tharion]]):** Sob os cuidados de **Mestre Orin Forja-Viva**, celebrando o ofício artesanal, a invenção e a engenharia.
+- **Jardim do Véu Silencioso ([[Lore/Exterior/Deuses Maiores/Nymara\|Nymara]]):** Cuidado por **Dama Sílvia do Véu**, espaço sereno dedicado aos ritos funerários e ao descanso.
+- **Pórtico da Lâmina Rubra ([[Lore/Exterior/Deuses Maiores/Varkhan\|Varkhan]]):** Orientado pelo **Capelão-Mestre Torsten Ferro**, voltado a juramentos de coragem e honra marcial.
 
-- **Interação com os jogadores e Mecânica:** As patrulhas priorizam a contenção sem morte (ataques corpo a corpo declarando _Nocaute / Dano Não-Letal_ do D&D 5e) para levar infratores a julgamento e cobrança de multas na Chancelaria. Nos distritos altos, conjurar magias sem autorização visível ou usar magias de encantamento contra nobres e oficiais aciona imediatamente a Guarda Solar (estatísticas de _Veterano_ e _Cavaleiro_).
+*(O culto a **[[Lore/Exterior/Deuses Maiores/Tiamat\|Tiamat]]** não possui catedral formal em Valiorus, sendo mantido em santuários privados ou entre artistas e viajantes.)*
 
-## 5. Altares e serviços religiosos
+### Sombras sob o Ouro
+Mesmo atrás das muralhas brancas e das patrulhas impecáveis, as grandes riquezas de Valiorus alimentam rumores persistentes. Nos salões dos Terraços de Marfim fala-se baixo sobre **A Seda Negra**, um círculo discreto capaz de conseguir convites impossíveis e segredos de famílias inteiras; nas docas dos Portões da Alvorada, marinheiros sussurram sobre os contrabandistas da **Maré Cinzenta**; e entre investigadores circulam boatos ainda mais sombrios sobre uma rede continental chamada **[[Lore/Jord/Hezógora/Facções/Guilda Cromática\|Guilda Cromática]]**, cuja extensão real permanece desconhecida.
 
-Os templos de Valiorus reverenciam os Deuses Maiores do panteão de Hezógora e concentram-se na **Alameda dos Seis Pilares**.
+---
 
-|Local|Divindade|Responsável|Função para os jogadores|
-|---|---|---|---|
-|**Basílica do Sol Nascente**|**Aelion** (Deus da Constituição, Vida e Sol)|Alta Sacerdotisa Celina Vane|Acolhimento médico mundano, ritos de vitalidade e solicitações de cura divina ou restauração.|
-|**Salão dos Sete Canários**|**Bahamut** (Deus da Inteligência)|Grão-Lector Albus|Consulta a arquivos teológicos, aconselhamento ético/estratégico e estudos acadêmicos. _(Nota para o Mestre: Parte da Seita de Bahamut que, sem saber, venera a Singularidade há 5.000 anos)_.|
-|**Oficina-Santuário do Engenho Azul**|**Tharion** (Deus da Sabedoria e Invenção)|Mestre Borin Forja-Viva|Ritos de consagração do trabalho artesanal, avaliação de mecanismos complexos e auxílio técnico para inventores e artífices.|
-|**Jardim do Véu Silencioso**|**Nymara** (Deusa do Carisma, Morte e Descanso)|Dama Vespera|Ritos funerários, preparação e preservação de mortos para o descanso ou transição da alma.|
-|**Pórtico da Lâmina Rubra**|**Varkhan** (Deus da Força e Guerra)|Capelão-Mestre Garrick Ferro|Juramentos de batalha, bênçãos marciais e desafios de combate ritualísticos.|
+## Comércio, Serviços e Lugares Notáveis
 
-- **Limites e Mecânica D&D 5e:** Orações e acolhimento religioso são gratuitos, mas **não equivalem a efeitos mágicos automáticos**. Tratamento mundano de feridos utiliza Sabedoria (Medicina). Magias divinas (_Curar Ferimentos_, _Restauração Menor/Maior_, _Repouso Tranquilo_ ou _Revivificar_) exigem a disponibilidade de um conjurador capaz no templo, o fornecimento integral dos componentes materiais exigidos pela magia (ex.: 300 po em diamantes para _Revivificar_) e uma doação oficial à ordem religiosa definida pelo mestre. _(O culto a **Tiamat**, Deusa da Destreza e Individualidade, não possui catedral formal, sendo praticado em santuários privados ou entre viajantes e artistas)_.
-
-## 6. Desordeiros e atividades clandestinas
-
-Em Valiorus, o submundo evita o confronto aberto com a guarda real, operando por meio de contrabando alfandegário, falsificação documental, agiotagem e tráfico de segredos políticos.
-
-|Grupo|Responsável conhecido|Atuação, utilidade e limites para os jogadores|
-|---|---|---|
-|**A Seda Negra**|Madame Camille ("A Tecelã")|**Falsificação e Espionagem Social:** Venda de documentos de identidade forjados, convites para eventos restritos da aristocracia e compra/venda de segredos políticos. _Mecânica:_ Documentos comprados (50 a 200 po) são criados com proficiência em _Kit de Falsificação_, concedendo vantagem em testes de Carisma (Enganação) contra guardas e burocratas.|
-|**A Maré Cinzenta**|Garrick "Porto-Fundo"|**Contrabando e Mercado Cinza:** Entrada e saída clandestina de pessoas ou cargas sem registro na alfândega (20 po por pessoa), receptação de itens sem origem comprovada (pagam 50% do valor) e venda de venenos básicos (_Veneno Básico_ do _Livro do Jogador_ ou toxinas sujeitas à disponibilidade do mestre).|
-|**Guilda Cromática**|**Oryx Sepsis** (liderança oculta continental) / Contato celular local anônimo|**Crime Organizado e Relíquias Ilícitas:** Organização clandestina com atuação continental envolvida em crimes graves, sequestros e busca por relíquias e poder dracônico. Seus membros locais desconhecem a verdadeira natureza de Oryx e do Conselho Cromático. Não está aberta a contratações casuais; o contato exige investigação ativa, senhas ou conexões da campanha.|
-
-## 7. Encontros, descanso e convivência
-
-Cada espaço de convivência de Valiorus atende a um perfil social e a uma necessidade prática distinta durante a sessão.
-
-|Local|Padrão e Custo (D&D 5e)|Responsável|Função prática para os jogadores|
-|---|---|---|---|
-|**Palacete Cisne de Ouro**|Rico a Aristocrático (2 po a 10 po/dia)|Maître Laurent Belrose|Hospedagem de alto luxo nos Terraços de Marfim, salas privadas com segurança contra espionagem comum e ambiente para negociar diretamente com nobres, diplomatas e grandes mercadores.|
-|**Estalagem O Marco da Estrada**|Modesto a Confortável (5 pp a 8 pp/dia)|Marta Escudo-Velho|Hospedagem funcional nos Portões da Alvorada, estábulos amplos para montarias e carroças, refeições fartas e ponto de encontro com caravaneiros, patrulheiros e aventureiros para ouvir rumores das estradas.|
-|**Teatro e Salão da Rosa Dourada**|Entrada: 5 pp a 2 po|Maestro Julian Vane|Centro cultural e artístico da cidade. Jogadores podem assistir a apresentações, coletar rumores da alta corte ou realizar apresentações musicais/artísticas (testes de Carisma [Atuação] ou _Instrumentos Musicais_ pela regra de _Praticar uma Profissão_ do D&D 5e para sustentar estilo de vida _Rico_ e atrair patronos).|
-|**Praça do Sol Invicto**|Espaço Público (Gratuito)|Arautos da Chancelaria|Ponto central da cidade para acompanhar proclamações do Arqui-Rei Valerius Valioros, decretos comerciais, festivais públicos e movimentações cívicas.|
-
-- **Descanso:** Os benefícios de descanso curto e descanso longo seguem estritamente as regras do _Livro do Jogador_ de D&D 5e; o custo da hospedagem reflete o nível de segurança do quarto, a privacidade e o círculo social ao qual os personagens têm acesso imediato.
-
-## 8. Referência rápida para o mestre
-
-|Necessidade dos jogadores|Onde ir e quem procurar|
-|---|---|
-|**Comprar/vender equipamentos comuns, gemas (100%) e componentes de magia**|**Galeria das Mil Moedas** (Cassian Vane)|
-|**Comprar armas/armaduras pesadas, pratear armas ou reparar metal/mecanismos**|**Arsenal e Forjas da Coroa** (Doran Valen)|
-|**Comprar poções, pergaminhos, tintas de grimório, identificar itens ou pesquisar lore**|**Conclave do Lótus Dourado** (Arquimaga Lyra Belmont)|
-|**Comprar/alugar cavalos, carruagens ou viajar em comboio seguro**|**Companhia das Rotas Reais** (Viktor Solis)|
-|**Encontrar missões civis, registrar contratos e receber recompensas**|**Salão dos Editais — Chancelaria Dourada** (Comissário Julian Kross)|
-|**Solicitar audiências com a Casa Valioros, salvo-condutos ou pagar fianças**|**Chancelaria Dourada — Administração Real** (Ministra Evelyn Vance)|
-|**Tratar de missões continentais, espionagem e diplomacia do Pacto**|**Bastião da Alvorada — 1ª Divisão do Pacto** (Capitã Aurelia Veyr)|
-|**Contratar escoltas, carregadores, cocheiros ou intérpretes**|**Companhia da Lança Dourada** (Intendente Marcus Vilar)|
-|**Procurar cura, serviços religiosos ou bênçãos de ofício**|**Alameda dos Seis Pilares** (Basílica de Aelion, Salão de Bahamut, Santuário de Tharion)|
-|**Obter documentos falsos, convites forjados ou comprar segredos nobres**|**A Seda Negra** (Madame Camille)|
-|**Entrar/sair sem alfândega, vender itens roubados ou comprar venenos**|**A Maré Cinzenta** (Garrick "Porto-Fundo")|
-|**Investigar atividades criminosas graves ou conexões dracônicas ocultas**|**Guilda Cromática** (Célula local / Oryx Sepsis)|
-|**Dormir em segurança aristocrática e negociar com a elite**|**Palacete Cisne de Ouro** (Laurent Belrose)|
-|**Dormir com custo acessível, guardar carroças e ouvir rumores de estrada**|**Estalagem O Marco da Estrada** (Marta Escudo-Velho)|
-|**Apresentar-se com música/arte e ouvir fofocas da corte**|**Teatro e Salão da Rosa Dourada** (Maestro Julian Vane)|
+- **Galeria das Mil Moedas *(Anel dos Mercadores)*:** Grande complexo comandado pelo **Mercador-Mor Cassian Vane**, onde viajantes encontram todo tipo de mercadoria comum, roupas de corte, componentes arcanos e cartas de câmbio aceitas em todo o continente.
+- **Arsenal e Forjas da Coroa *(Anel dos Mercadores)*:** Conduzido pelo **Mestre-Armeiro Doran Valen**, referência em armas marciais, armaduras pesadas, prateamento, reparos e gravações de gala para a corte.
+- **Conclave do Lótus Dourado *(Anel dos Mercadores)*:** Instituição arcana chefiada pela **Arquimaga Lyra Belmont**, procurada por conjuradores e estudiosos em busca de poções, pergaminhos, identificação de itens e acesso à sua biblioteca erudita.
+- **Companhia das Rotas Reais *(Portões da Alvorada)*:** Gerida pelo **Intendente Viktor Solis**, responsável por montarias, carruagens e comboios seguros por terra e mar.
+- **Companhia da Lança Dourada *(Portões da Alvorada)*:** Coordenada pelo **Intendente Marcus Vilar**, ponto oficial para contratar escoltas, cocheiros, auxiliares, intérpretes e consultores de etiqueta.
+- **Palacete Cisne de Ouro *(Terraços de Marfim)*:** Hospedaria de luxo dirigida pelo **Maître Laurent Belrose**, preferida por diplomatas, nobres e mercadores que buscam conforto e discrição.
+- **Estalagem O Marco da Estrada *(Portões da Alvorada)*:** Pousada acolhedora de **Marta Escudo-Velho**, com estábulos amplos e mesas sempre cheias de caravaneiros e histórias de estrada.
+- **Teatro e Salão da Rosa Dourada *(Terraços de Marfim)*:** Coração cultural conduzido pelo **Maestro Julian Vane**, palco de espetáculos disputados e fofocas da alta sociedade.
+- **Praça do Sol Invicto *(Anel dos Mercadores)*:** Ampla praça de mármore branco onde são anunciados decretos reais, celebrações cívicas e a abertura da Semana do Ouro Aberto.
