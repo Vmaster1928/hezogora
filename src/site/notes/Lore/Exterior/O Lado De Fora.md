@@ -56,10 +56,11 @@ E quando nascer novamente, será uma criatura mortal.
 
 Seu antigo status divino terá terminado.
 
+![O PANTEÃO.png](/img/user/Campanha/Imagens/O%20PANTE%C3%83O.png)
+
 [[Lore/Exterior/Deuses Maiores/0s Deuses Maiores\|0s Deuses Maiores]]
 
 [[Lore/Exterior/Deuses Absolutas/Claro e Escuro\|Claro e Escuro]]
 
 [[Lore/Exterior/Deuses Menores/0s Deuses Menores\|0s Deuses Menores]]
 
-[O PANTEÃO.png](/img/user/Campanha/Imagens/O%20PANTE%C3%83O.png)

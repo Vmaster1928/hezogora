@@ -11,6 +11,8 @@ Em meio a esse cenário existe o **Pacto dos Guardiões**, uma organização con
 
 Hezógora é um continente onde a paz é frágil, os interesses raramente são unânimes e as ações de indivíduos e nações podem mudar o destino de muitos. Um mundo no qual heróis e vilões nem sempre são definidos por suas escolhas mais evidentes, e onde a linha entre o certo e o errado pode ser tão afiada quanto uma navalha.
 
+![HEZÓGORA.png](/img/user/Campanha/Imagens/HEZ%C3%93GORA.png)
+
 [[Lore/Jord/Hezógora/Facções/Guilda Cromática\|Guilda Cromática]]
 
 [[Lore/Jord/Hezógora/Localidades/Valiorus/A cidade Dourada\|A cidade Dourada]]
@@ -22,8 +24,6 @@ Hezógora é um continente onde a paz é frágil, os interesses raramente são u
 [[Lore/Jord/Hezógora/Facções/O Pacto Dos Guardiões\|O Pacto Dos Guardiões]]
 
 [[Lore/Jord/Hezógora/Localidades/Violetwoods/A Cidade Das Cerejeiras\|A Cidade Das Cerejeiras]]
-
-[HEZÓGORA.png](/img/user/Campanha/Imagens/HEZ%C3%93GORA.png)
 
 [[Lore/Jord/Hezógora/Localidades/Ampato/A Cidades Dos Mil Sinos\|A Cidades Dos Mil Sinos]]
 

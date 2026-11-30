@@ -11,6 +11,8 @@ As almas podem reencarnar em qualquer Círculo, em um processo natural cuja dest
 
 Os Círculos são separados pelo Oceano Galáctico, enquanto o Exterior existe além do universo e não faz parte dele.
 
+![O UNIVERSO.png](/img/user/Campanha/Imagens/O%20UNIVERSO.png)
+
 [[Lore/Exterior/O Lado De Fora\|O Lado De Fora]]
 
 [[Lore/Infernus/O Circulo Infernal\|O Circulo Infernal]]
@@ -26,7 +28,5 @@ Os Círculos são separados pelo Oceano Galáctico, enquanto o Exterior existe a
 [[Lore/Jord/O Círculo Material\|O Círculo Material]]
 
 [[Lore/Repos/A Terra Dos Mortos\|A Terra Dos Mortos]]
-
-[O UNIVERSO.png](/img/user/Campanha/Imagens/O%20UNIVERSO.png)
 
 [[Lore/O Oceano Galáctico/O Oceano\|O Oceano]]
