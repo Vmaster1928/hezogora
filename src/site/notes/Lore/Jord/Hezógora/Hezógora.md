@@ -15,16 +15,16 @@ Hezógora é um continente onde a paz é frágil, os interesses raramente são u
 
 [[Lore/Jord/Hezógora/Facções/Guilda Cromática\|Guilda Cromática]]
 
-[[Lore/Jord/Hezógora/Localidades/Valiorus/A cidade Dourada\|A cidade Dourada]]
+[[Lore/Jord/Hezógora/Localidades/Valiorus/Valiorus\|Valiorus]]
 
-[[Lore/Jord/Hezógora/Localidades/Melbourne/A Fortaleza Sangrenta\|A Fortaleza Sangrenta]]
+[[Lore/Jord/Hezógora/Localidades/Melbourne/Melbourne\|Melbourne]]
 
-[[Lore/Jord/Hezógora/Localidades/Creepwoods/A Floresta Abissal\|A Floresta Abissal]]
+[[Lore/Jord/Hezógora/Localidades/Creepwoods/Creepwoods\|Creepwoods]]
 
 [[Lore/Jord/Hezógora/Facções/O Pacto Dos Guardiões\|O Pacto Dos Guardiões]]
 
-[[Lore/Jord/Hezógora/Localidades/Violetwoods/A Cidade Das Cerejeiras\|A Cidade Das Cerejeiras]]
+[[Lore/Jord/Hezógora/Localidades/Violetwoods/Violetwoods\|Violetwoods]]
 
-[[Lore/Jord/Hezógora/Localidades/Ampato/A Cidades Dos Mil Sinos\|A Cidades Dos Mil Sinos]]
+[[Lore/Jord/Hezógora/Localidades/Ampato/Ampato\|Ampato]]
 
-[[Lore/Jord/Hezógora/Localidades/Stonecastle/A Cidade Forteleza\|A Cidade Forteleza]]
+[[Lore/Jord/Hezógora/Localidades/Stonecastle/Stonecastle\|Lore/Jord/Hezógora/Localidades/Stonecastle/Stonecastle]]
